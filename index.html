@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muneer-Ahmed_Todo System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>Advanced Todo</h1>
+
+        <div class="input-section">
+            <input id="todo-input" type="text" placeholder="Add a task...">
+            <input id="todo-time" type="datetime-local">
+            <button id="add-button">Add</button>
+        </div>
+
+        <div class="score-board">
+            Score: <span id="score">0</span> |
+            Rank: <span id="rank">Beginner</span>
+        </div>
+
+        <!-- COUNTERS (FIXED PLACE) -->
+        <div class="task-stats">
+            <span>All: <strong id="all-count">0</strong></span>
+            <span>Pending: <strong id="pending-count">0</strong></span>
+            <span>Completed: <strong id="completed-count">0</strong></span>
+        </div>
+
+        <div class="progress-wrapper">
+            <div id="progress-bar"></div>
+        </div>
+    </header>
+    <!-- TODO LIST -->
+    <ul id="all-todos" class="todos-list"></ul>
+
+    <!-- BOTTOM ACTIONS -->
+    <div class="controls bottom-controls">
+        <button id="complete-all">Complete All</button>
+        <button id="delete-all">Delete All</button>
+    </div>
+
+</div>
+
+<script src="index.js"></script>
+<div>
+<footer>
+    <p>Advanced Todo System &copy; 2024</p>
+</footer>
+</div>
+</body>
+</html>
